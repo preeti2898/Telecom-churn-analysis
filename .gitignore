@@ -1,0 +1,19 @@
+# Environments
+venv/
+pycaret-env/
+.venv/
+
+# Logs
+*.log
+logs/
+catboost_info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
